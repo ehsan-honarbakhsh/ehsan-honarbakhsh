@@ -10,7 +10,6 @@
 
 <img src="./assets/stack.svg" width="100%" alt="Python, SQL, Django, FastAPI, Celery, React, PostgreSQL, Google Cloud." />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0b1220?style=for-the-badge&logo=githubpages&logoColor=2dd4bf)](https://ehsan-honarbakhsh.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ehsan-honarbakhsh-bb3205173)
 
 </div>
