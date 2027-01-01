@@ -1,46 +1,16 @@
-# Ehsan Honarbakhsh
+<div align="center">
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/ehsan-honarbakhsh-bb3205173/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-</p>
+<img src="./assets/header.svg" width="100%" alt="Ehsan Honarbakhsh, Software Engineer, Data and AI. MSc Data Science and AI, BSc Software Engineering." />
 
-## About Me
+<img src="./assets/quote.svg" width="100%" alt="Designing a data-intensive system is like an ART." />
 
-Hello! I'm Ehsan Honarbakhsh, a passionate **Software Engineer** and **Data Scientist** with a strong focus on creating intelligent, scalable, and impactful solutions. I thrive on designing innovative algorithms, extracting insights from data, and building robust systems that solve real-world problems. With a blend of technical expertise and creative problem-solving, I aim to push the boundaries of technology in machine learning, data engineering, and web development.
+<img src="./assets/architecture.svg" width="100%" alt="Architecting data-intensive systems: reliability, scalability and maintainability." />
 
-- **Specialisations**: Web Development, Algorithm Design, Machine Learning, Deep Learning and Data Engineering.
-- **Fun Fact**: I'm a coffee aficionado and fitness enthusiast, always chasing the perfect brew and a great workout!
+<img src="./assets/pipeline.svg" width="100%" alt="Data pipeline: ingest, validate, transform, store, serve, built securely." />
 
-## Expertise
+<img src="./assets/stack.svg" width="100%" alt="Python, SQL, Django, FastAPI, Celery, React, PostgreSQL, Google Cloud." />
 
-### Technical Skills
+[![Portfolio](https://img.shields.io/badge/Portfolio-0b1220?style=for-the-badge&logo=githubpages&logoColor=2dd4bf)](https://ehsan-honarbakhsh.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ehsan-honarbakhsh-bb3205173)
 
-- **Programming Languages**: Python, R, SQL
-- **Frameworks & Tools**: Django, FastAPI, LangChain, LangGraph, Celery
-- **Databases**: PostgreSQL
-- **Domains**:
-  - Web Development & Microservices Architecture
-  - Algorithm Design
-  - Machine Learning & Deep Learning
-  - Data Engineering & Real-time Data Processing
-  - Statistical Analysis
-
-### Key Strengths
-
-- Developing scalable web applications with FastAPI and Django
-- Building real-time data pipelines 
-- Designing and implementing machine learning and deep learning models
-- Optimising data workflows 
-- Proficient in database management and complex SQL queries
-
-## Connect with Me
-
-I'm always excited to collaborate, discuss innovative ideas, or explore new opportunities. Feel free to reach out!
-
-- 📫 **LinkedIn**: [Ehsan Honarbakhsh](https://www.linkedin.com/in/ehsan-honarbakhsh-bb3205173/)
-
-## Projects & Contributions
-
-Explore my GitHub repositories to see my work in action, including projects in machine learning, data engineering, and web development. I'm passionate about open-source contributions and welcome opportunities to collaborate on impactful projects.
-
-
+</div>
